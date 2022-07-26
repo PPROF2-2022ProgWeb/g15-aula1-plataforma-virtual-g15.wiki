@@ -4,7 +4,14 @@ Nuestro sistema permitirá conectar la oferta educativa disponible en Argentina,
 
 ### Requerimientos de instalación
 
+***
+
 * Editor de código ( [Visual Studio Code](https://code.visualstudio.com/), [Sublime Text](https://www.sublimetext.com/), [Atom](https://atom.io/), etc.)
 * [Node js](https://nodejs.org/es/)
 * [Angular/Cli](https://angular.io/cli)
 
+### Páginas del Wiki
+
+***
+
+* Especificación de Requisitos de Software
