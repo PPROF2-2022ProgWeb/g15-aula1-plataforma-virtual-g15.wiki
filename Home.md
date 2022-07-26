@@ -14,4 +14,4 @@ Nuestro sistema permitirá conectar la oferta educativa disponible en Argentina,
 
 ***
 
-* Especificación de Requisitos de Software
+* [Especificación de Requisitos de Software](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Especificaci%C3%B3n-de-Requisitos-de-Software)
