@@ -79,38 +79,38 @@ Virginia Fernandez_
 ### Contenido
 #
 1. [Ficha del documento](#ficha-del-documento)
-1. Contenido
-   1. Introducción
-      1. Propósito
-      1. Alcance
-      1. Personal involucrado
-      1. Definiciones, acrónimos y abreviaturas
-      1. Referencias
-      1. Resumen
-   1. Descripción general
-      1. Perspectiva del producto
-      1. Características de los usuarios
-      1. Restricciones
-   1. Requisitos específicos
-      1. Product Backlog
-      1. Sprints
-         1. Sprint 1
-         1. Sprint 2
-         1. Sprint 3
-         1. Sprint 0
-         1. Sprint 1
+1. [Contenido](#contenido)
+   1. [Introducción](#-i-introducción)
+      1. [Propósito](#-ia-propósito)
+      1. [Alcance](#-ib-alcance)
+      1. [Personal involucrado](#-ic-personal-involucrado)
+      1. [Definiciones, acrónimos y abreviaturas](#-id-definiciones-acrónimos-y-abreviaturas)
+      1. [Referencias](#-ie-referencias)
+      1. [Resumen](#-if-resumen)
+   1. [Descripción general](#-ii-descripción-general)
+      1. [Perspectiva del producto](#-iia-perspectiva-del-producto)
+      1. [Características de los usuarios](#-iib-características-de-los-usuarios)
+      1. [Restricciones](#-iic-restricciones)
+   1. [Requisitos específicos](#-iii-requisitos-específicos)
+      1. [Product Backlog](#-iiia-product-backlog)
+      1. [Sprints](#-iiib-sprints)
+         1. [Sprint 1](#-iiiba-sprint-1)
+         1. [Sprint 2](#-iiibb-sprint-2)
+         1. [Sprint 3](#-iiibc-sprint-3)
+         1. [Sprint 0](#-iiibd-sprint-0)
+         1. [Sprint 1](#-iiibe-sprint-1)
 # 
-**📃 i. Introducción**
+### 📃 i. Introducción
 
 Este documento es una Especificación de Requisitos Software (ERS) para plataforma de oferta educativa “Saber Conectar”. Esta especificación se ha estructurado basándose en las directrices dadas por el estándar IEEE Práctica Recomendada para Especificaciones de Requisitos Software ANSI/IEEE 830, 1998.
 
 # 
-**📃 i.a. Propósito**
+### 📃 i.a. Propósito
 
 El presente documento tiene como propósito definir las especificaciones funcionales, para el desarrollo de un sistema de información web que permitirá conectar la oferta de nivel educativa media y/o superior, permitiendo tener información actualizada y centralizada en nuestra plataforma, sobre la disponibilidad de cupos, orientaciones, carreras, cursos, etc. de las instituciones educativas de la República Argentina.
 
 # 
-**📃 i.b. Alcance**
+### 📃 i.b. Alcance
 
 Esta especificación de requisitos está dirigida a los usuarios del sistema Saber Conectar: estudiantes e instituciones, con el beneficio de facilitar la obtención de información clara, precisa y actualizada con el objetivo de que futuros alumnos puedan conocer las opciones de la oferta educativa de nuestro país.
 Como  meta  del sistema proponemos crear una plataforma web que centralice la oferta educativa y simplifique la búsqueda para los interesados.
@@ -126,7 +126,7 @@ Como  meta  del sistema proponemos crear una plataforma web que centralice la of
   * El usuario Institución podrá modificar y/o eliminar sus cursos/carreras sin restricciones.
 
 # 
-**📃 i.c. Personal involucrado**
+### 📃 i.c. Personal involucrado
 
 🔷Nombre: Cintia Natalia Abate
 
@@ -178,7 +178,7 @@ Como  meta  del sistema proponemos crear una plataforma web que centralice la of
 
 🔷Información de contacto : [virysole23@gmail.com](mailto:virysole23@gmail.com)
 #
-**📃 i.d. Definiciones, acrónimos y abreviaturas**
+### 📃 i.d. Definiciones, acrónimos y abreviaturas
 
 ✅Usuario : Persona que usará el sistema para gestionar procesos
 
@@ -217,23 +217,23 @@ Como  meta  del sistema proponemos crear una plataforma web que centralice la of
 ✅ANGULAR: Angular es un framework opensource desarrollado por Google para facilitar la creación y programación de aplicaciones web de una sola página, las webs SPA (Single Page Application).
 
 #
-**📃 i.e. Referencias**
+### 📃 i.e. Referencias
 
 Título del documento: Standard IEEE 830 - 1998 IEEE
 #
-**📃 i.f. Resumen**
+### 📃 i.f. Resumen
 
 Este sistema web permitirá conectar la oferta educativa de nivel medio y/o superior disponible en la región geográfica de Argentina, con un sector específico demandante. Permitiéndoles a los futuros estudiantes obtener información actualizada sobre la disponibilidad de cupos de cursos o carreras ofrecidas por instituciones educativas. Tiene por objetivo también, facilitar información clara, precisa y actualizada de la oferta educativa para que futuros alumnos puedan conocer sus propuestas académicas, es decir, que la plataforma web centralice la oferta educativa y simplifique la búsqueda para los interesados.
 Dicho sistema comenzará como una plataforma o sitio web donde los usuarios (alumnos e instituciones educativas) deberán registrarse. Esos registros serán cargados y administrados en una base de datos, donde posteriormente se actualizarán para recorrer el sitio haciendo uso de los filtros correspondientes a la información que deseen obtener. Además, permitirá al usuario Alumno acceder al beneficio de una (1) inscripción semestral, además de ver su inscripción, modificarla o eliminarla y al usuario Institución la creación y/o carga de tres (3) cursos o carreras cada seis (6) meses, pudiendo modificarlas de forma limitada.
 Se incorporará un e-commerce para ofrecer a los usuarios la compra de una licencia o membresía PREMIUM con la cual podrán acceder a más beneficios en la plataforma. El usuario Institución podrá modificar sus cursos y/o carreras sin restricciones y también eliminarlos. El usuario Alumno podrá inscribirse a más de un (1) curso o carrera en el semestre.
 #
-**📃 ii Descripción general**
+### 📃 ii Descripción general
 #
-**📃 ii.a Perspectiva del producto**
+### 📃 ii.a Perspectiva del producto
 
 El sistema Saber Conectar será un producto diseñado para trabajar en entornos web, lo que permitirá su utilización de forma rápida, eficaz y segura, además de integrar datos específicos de las instituciones educativas, como el redireccionamiento a sus páginas webs, redes sociales y el registro de usuarios con la opción de hacerse “usuarios Premium” y poder acceder a más beneficios.
 #
-**📃 ii.b Características de los usuarios**
+### 📃 ii.b Características de los usuarios
 
 Tipo de usuario: _Administrador_
 
@@ -259,18 +259,18 @@ Formación: _Manejo de entornos web._
 
 Actividades: _Observa e indaga información sobre la plataforma, precios de licencias y envío de consultas  sin necesidad de estar registrado._
 #
-**📃 ii.c Restricciones**
+### 📃 ii.c Restricciones
 
 * Interfaz para ser usada con internet.
 * Lenguajes y tecnologías en uso: HTML, CSS, Base de datos, MySQL, Java, JavaScript, TypeScript.
 * Cada alumno podrá efectuar una inscripción gratuita por mes a un curso o una carrera, y en caso de querer realizar más inscripciones se le ofrecerá una licencia PREMIUM.
 * Cada institución podrá efectuar tres posteos gratuitos por mes, y en caso de querer hacer más publicaciones se le ofrecerá una licencia PREMIUM.
 #
-**📃 iii Requisitos Específicos**
+### 📃 iii Requisitos Específicos**
 
 [Requisitos de cada Sprint](https://docs.google.com/document/d/1fXyYKkt1AlqCC7e_ym8ttpuUlEp5y-aYPlNThL0zJmQ/edit)
 #
-**📃 iii.a. Product Backlog**
+### 📃 iii.a. Product Backlog
 
 **Prioridad:** _Alta_
 
@@ -425,9 +425,9 @@ Actividades: _Observa e indaga información sobre la plataforma, precios de lice
 
 **Iteración(Sprint):** _003_
 #
-**📃 iii.b. Sprints**
+### 📃 iii.b. Sprints
 #
-**📃 iii.b.a. Sprint 1**
+### 📃 iii.b.a. Sprint 1
 
 **Sprint Backlog:** _El objetivo de este sprint es diseñar el logo del sistema.
 Estructura HTML front. Instalación y registro en GIT. Tablero Kanban. Realizar el mapa de sitio._
@@ -452,7 +452,7 @@ _Eduardo Zoto_
 
 **Inconvenientes:** _Descargar un editor de imágenes para tal fin._
 #
-**📃 iii.b.b. Sprint 2**
+### 📃 iii.b.b. Sprint 2
 
 **Sprint Backlog:** _En este sprint trabajamos con Frontend y Backend:_
 * _Para el Frontend:_
@@ -490,7 +490,7 @@ _Eduardo Zoto_
 **Inconvenientes:** _Algunas fallas en la implementación del bootstrap.
 Necesitamos de material extra (información) para poder conectar la base de datos al MySQL. No llegamos a actualizar el documento en tiempo y forma._
 #
-**📃 iii.b.c. Sprint 3**
+### 📃 iii.b.c. Sprint 3
 
 **Sprint Backlog:** _Continuamos trabajamos con Frontend y Backend. 
 En esta oportunidad se hará entrega del producto en funcionamiento.
@@ -538,7 +538,7 @@ Estas funcionalidades las agregamos en el archivo registro-al.html.
  
 La conexión a la base de datos se realizó de registro-al.html, asociado a enviar.php.
 #
-**📃 iii.b.d. Sprint 0**
+### 📃 iii.b.d. Sprint 0
 
 **Sprint Backlog:** _Desafío e-commerce: tareas de inicio, revisión y análisis._
 
@@ -571,7 +571,7 @@ _Virginia Fernández_
   * Planteamos Historias de Usuarios y Tareas dependientes de las US, incorporándolas en el repositorio remoto GitHub. 
   * Definimos de tareas dentro de las Historias de Usuario en GitHub.
 #
-**📃 iii.b.e. Sprint 2**
+### 📃 iii.b.e. Sprint 1
 
 **Sprint Backlog:** _Implementación FRONTEND._
 
