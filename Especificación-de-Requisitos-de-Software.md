@@ -78,7 +78,7 @@ Virginia Fernandez_
 
 ### Contenido
 #
-1. Ficha del documento
+1. [Ficha del documento](#ficha-del-documento)
 1. Contenido
    1. Introducción
       1. Propósito
