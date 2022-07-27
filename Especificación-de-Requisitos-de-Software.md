@@ -592,3 +592,9 @@ _Virginia Fernández_
 **Calendario:** _3 semanas_
 
 **Inconvenientes:** _Error al implementar el RoutingModule ( Solucionado ) ._
+
+* Planning
+* Daily
+* Review
+* [Retrospective](https://ideaboardz.com/for/Sprint%201/4547921)  
+
