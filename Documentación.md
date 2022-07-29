@@ -1,6 +1,6 @@
 # Indice
 * [Internacionalización](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#internacionalizaci%C3%B3n)
-  * [Instalación de las dependencias](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n/_edit#instalaci%C3%B3n-de-dependencias)
+  * [Instalación de las dependencias](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#instalaci%C3%B3n-de-dependencias)
   * [Preparación de la aplicación](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n/_edit#preparaci%C3%B3n-de-la-aplicaci%C3%B3n)
   * [Función cambiarIdioma()](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n/_edit#creando-funci%C3%B3n-cambiaridioma)
   * [Creando traducciones](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n/_edit#creamos-las-traducciones)
