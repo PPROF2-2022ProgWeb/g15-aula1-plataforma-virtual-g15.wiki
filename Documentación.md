@@ -194,3 +194,5 @@ El proyecto se encuentra en fase de desarrollo y esta sujeto a constantes cambio
 
 ## DER 🔀
 El proyecto se encuentra en fase de desarrollo y esta sujeto a constantes cambios.
+
+![Diagrama](https://ibb.co/sqgqp1n"><img src="https://i.ibb.co/0rnrp9T/der-final.png)
