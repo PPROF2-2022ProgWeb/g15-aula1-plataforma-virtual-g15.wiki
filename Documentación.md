@@ -7,7 +7,7 @@
   * [Llamando las variables ](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#llamamos-las-variables-creadas)
 * [Mapa del sitio](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#mapa-de-sitio-)
 * [Diagrama Entidad Relación - DER](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#der-)
-
+* [SQL Script]()
 
 ***
 
@@ -199,6 +199,7 @@ El proyecto se encuentra en fase de desarrollo y esta sujeto a constantes cambio
 
 ## SQL Script
 
+```
 -- MySQL Workbench Forward Engineering
 
 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0;
@@ -515,3 +516,4 @@ DEFAULT CHARACTER SET = utf8mb3;
 SET SQL_MODE=@OLD_SQL_MODE;
 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS;
 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS;
+```
