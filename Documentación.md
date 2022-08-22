@@ -196,3 +196,322 @@ El proyecto se encuentra en fase de desarrollo y esta sujeto a constantes cambio
 El proyecto se encuentra en fase de desarrollo y esta sujeto a constantes cambios.
 
 ![Diagrama](https://i.ibb.co/0rnrp9T/der-final.png)
+
+## SQL Script
+
+-- MySQL Workbench Forward Engineering
+
+SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0;
+SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0;
+SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION';
+
+-- -----------------------------------------------------
+-- Schema saber_conectar
+-- -----------------------------------------------------
+
+-- -----------------------------------------------------
+-- Schema saber_conectar
+-- -----------------------------------------------------
+CREATE SCHEMA IF NOT EXISTS `saber_conectar` DEFAULT CHARACTER SET utf8mb3 ;
+USE `saber_conectar` ;
+
+-- -----------------------------------------------------
+-- Table `saber_conectar`.`provincias`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `saber_conectar`.`provincias` (
+  `idProvincia` INT NOT NULL AUTO_INCREMENT,
+  `NombreProvincia` VARCHAR(45) NOT NULL,
+  `FechaBaja` BIT(1) NOT NULL,
+  PRIMARY KEY (`idProvincia`))
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8mb3;
+
+
+-- -----------------------------------------------------
+-- Table `saber_conectar`.`ciudades`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `saber_conectar`.`ciudades` (
+  `idCiudad` INT NOT NULL AUTO_INCREMENT,
+  `NombreCiudad` VARCHAR(45) NOT NULL,
+  `FechaBaja` BIT(1) NOT NULL,
+  PRIMARY KEY (`idCiudad`))
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8mb3;
+
+
+-- -----------------------------------------------------
+-- Table `saber_conectar`.`paises`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `saber_conectar`.`paises` (
+  `idPais` INT NOT NULL AUTO_INCREMENT,
+  `NombrePais` VARCHAR(45) NOT NULL,
+  `FechaBaja` BIT(1) NOT NULL,
+  PRIMARY KEY (`idPais`))
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8mb3;
+
+
+-- -----------------------------------------------------
+-- Table `saber_conectar`.`usuarios`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `saber_conectar`.`usuarios` (
+  `idUsuario` INT NOT NULL AUTO_INCREMENT,
+  `Email` VARCHAR(45) NOT NULL,
+  `Contrasenia` VARCHAR(100) NOT NULL,
+  `FechaBaja` BIT(1) NOT NULL,
+  `provincias_idProvincia` INT NOT NULL,
+  `ciudades_idCiudad` INT NOT NULL,
+  `paises_idPais` INT NOT NULL,
+  PRIMARY KEY (`idUsuario`, `provincias_idProvincia`, `ciudades_idCiudad`, `paises_idPais`),
+  INDEX `fk_usuarios_provincias1_idx` (`provincias_idProvincia` ASC) VISIBLE,
+  INDEX `fk_usuarios_ciudades1_idx` (`ciudades_idCiudad` ASC) VISIBLE,
+  INDEX `fk_usuarios_paises1_idx` (`paises_idPais` ASC) VISIBLE,
+  CONSTRAINT `fk_usuarios_provincias1`
+    FOREIGN KEY (`provincias_idProvincia`)
+    REFERENCES `saber_conectar`.`provincias` (`idProvincia`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION,
+  CONSTRAINT `fk_usuarios_ciudades1`
+    FOREIGN KEY (`ciudades_idCiudad`)
+    REFERENCES `saber_conectar`.`ciudades` (`idCiudad`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION,
+  CONSTRAINT `fk_usuarios_paises1`
+    FOREIGN KEY (`paises_idPais`)
+    REFERENCES `saber_conectar`.`paises` (`idPais`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION)
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8mb3;
+
+
+-- -----------------------------------------------------
+-- Table `saber_conectar`.`alumnos`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `saber_conectar`.`alumnos` (
+  `idAlumno` INT NOT NULL AUTO_INCREMENT,
+  `Nombre` VARCHAR(45) NOT NULL,
+  `Apellido` VARCHAR(45) NOT NULL,
+  `NumeroDocumento` INT NOT NULL,
+  `Fecha_Nacimiento` DATE NOT NULL,
+  `FechaBaja` BIT(1) NOT NULL,
+  `usuarios_idUsuario` INT NOT NULL,
+  PRIMARY KEY (`idAlumno`),
+  INDEX `fk_alumnos_usuarios1_idx` (`usuarios_idUsuario` ASC) VISIBLE,
+  CONSTRAINT `fk_alumnos_usuarios1`
+    FOREIGN KEY (`usuarios_idUsuario`)
+    REFERENCES `saber_conectar`.`usuarios` (`idUsuario`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION)
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8mb3;
+
+
+-- -----------------------------------------------------
+-- Table `saber_conectar`.`carreras`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `saber_conectar`.`carreras` (
+  `idCarrera` INT NOT NULL AUTO_INCREMENT,
+  `NombreCarrera` VARCHAR(60) NOT NULL,
+  `DescripcionCarrera` VARCHAR(180) NOT NULL,
+  `FechaInicioCarrera` DATE NOT NULL,
+  `FechaFinCarrera` DATE NOT NULL,
+  `FechaBaja` BIT(1) NOT NULL,
+  PRIMARY KEY (`idCarrera`))
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8mb3;
+
+
+-- -----------------------------------------------------
+-- Table `saber_conectar`.`instituciones`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `saber_conectar`.`instituciones` (
+  `idInstitucion` INT NOT NULL AUTO_INCREMENT,
+  `NombreInstitucion` VARCHAR(60) NOT NULL,
+  `CUIT` VARCHAR(25) NOT NULL,
+  `FechaBaja` BIT(1) NOT NULL,
+  `usuarios_idUsuario` INT NOT NULL,
+  PRIMARY KEY (`idInstitucion`),
+  INDEX `fk_instituciones_usuarios1_idx` (`usuarios_idUsuario` ASC) VISIBLE,
+  CONSTRAINT `fk_instituciones_usuarios1`
+    FOREIGN KEY (`usuarios_idUsuario`)
+    REFERENCES `saber_conectar`.`usuarios` (`idUsuario`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION)
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8mb3;
+
+
+-- -----------------------------------------------------
+-- Table `saber_conectar`.`carreras_institucion`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `saber_conectar`.`carreras_institucion` (
+  `Carreras_idCarrera` INT NOT NULL,
+  `Institucion_idInstitucion` INT NOT NULL,
+  PRIMARY KEY (`Carreras_idCarrera`, `Institucion_idInstitucion`),
+  INDEX `fk_Carreras_has_Institucion_Institucion1_idx` (`Institucion_idInstitucion` ASC) VISIBLE,
+  INDEX `fk_Carreras_has_Institucion_Carreras1_idx` (`Carreras_idCarrera` ASC) VISIBLE,
+  CONSTRAINT `fk_Carreras_has_Institucion_Carreras1`
+    FOREIGN KEY (`Carreras_idCarrera`)
+    REFERENCES `saber_conectar`.`carreras` (`idCarrera`),
+  CONSTRAINT `fk_Carreras_has_Institucion_Institucion1`
+    FOREIGN KEY (`Institucion_idInstitucion`)
+    REFERENCES `saber_conectar`.`instituciones` (`idInstitucion`))
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8mb3;
+
+
+-- -----------------------------------------------------
+-- Table `saber_conectar`.`cursos`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `saber_conectar`.`cursos` (
+  `idCurso` INT NOT NULL AUTO_INCREMENT,
+  `NombreCurso` VARCHAR(60) NOT NULL,
+  `DescripcionCurso` VARCHAR(180) NOT NULL,
+  `FechaInicioCurso` DATE NOT NULL,
+  `FechaFinCurso` DATE NOT NULL,
+  `FechaBaja` BIT(1) NOT NULL,
+  PRIMARY KEY (`idCurso`))
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8mb3;
+
+
+-- -----------------------------------------------------
+-- Table `saber_conectar`.`institucion_cursos`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `saber_conectar`.`institucion_cursos` (
+  `Institucion_idInstitucion` INT NOT NULL,
+  `Cursos_idCurso` INT NOT NULL,
+  PRIMARY KEY (`Institucion_idInstitucion`, `Cursos_idCurso`),
+  INDEX `fk_Institucion_has_Cursos_Cursos1_idx` (`Cursos_idCurso` ASC) VISIBLE,
+  INDEX `fk_Institucion_has_Cursos_Institucion1_idx` (`Institucion_idInstitucion` ASC) VISIBLE,
+  CONSTRAINT `fk_Institucion_has_Cursos_Cursos1`
+    FOREIGN KEY (`Cursos_idCurso`)
+    REFERENCES `saber_conectar`.`cursos` (`idCurso`),
+  CONSTRAINT `fk_Institucion_has_Cursos_Institucion1`
+    FOREIGN KEY (`Institucion_idInstitucion`)
+    REFERENCES `saber_conectar`.`instituciones` (`idInstitucion`))
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8mb3;
+
+
+-- -----------------------------------------------------
+-- Table `saber_conectar`.`Productos`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `saber_conectar`.`Productos` (
+  `idProducto` INT NOT NULL AUTO_INCREMENT,
+  `NombreProducto` VARCHAR(60) NOT NULL,
+  `PrecioProducto` INT NOT NULL,
+  `Cantidad` INT(4) NULL,
+  PRIMARY KEY (`idProducto`))
+ENGINE = InnoDB;
+
+
+-- -----------------------------------------------------
+-- Table `saber_conectar`.`resumen_venta`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `saber_conectar`.`resumen_venta` (
+  `idResumen_venta` INT NOT NULL AUTO_INCREMENT,
+  `Cantidad` INT(5) NOT NULL,
+  `Productos_idProducto` INT NOT NULL,
+  `Total` INT(10) NOT NULL,
+  PRIMARY KEY (`idResumen_venta`),
+  INDEX `fk_resumen_venta_Productos1_idx` (`Productos_idProducto` ASC) VISIBLE,
+  CONSTRAINT `fk_resumen_venta_Productos1`
+    FOREIGN KEY (`Productos_idProducto`)
+    REFERENCES `saber_conectar`.`Productos` (`idProducto`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION)
+ENGINE = InnoDB;
+
+
+-- -----------------------------------------------------
+-- Table `saber_conectar`.`tipoFactura`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `saber_conectar`.`tipoFactura` (
+  `idTipoFactura` INT NOT NULL AUTO_INCREMENT,
+  `Tipo` ENUM('A', 'B', 'C') NOT NULL,
+  PRIMARY KEY (`idTipoFactura`))
+ENGINE = InnoDB;
+
+
+-- -----------------------------------------------------
+-- Table `saber_conectar`.`facturas`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `saber_conectar`.`facturas` (
+  `idFactura` INT NOT NULL AUTO_INCREMENT,
+  `tipoFactura_idTipoFactura` INT NOT NULL,
+  `usuarios_idUsuario` INT NOT NULL,
+  `fechaApertura` DATE NOT NULL,
+  `resumen_venta_idResumen_venta` INT NOT NULL,
+  PRIMARY KEY (`idFactura`),
+  INDEX `fk_facturas_resumen_venta1_idx` (`resumen_venta_idResumen_venta` ASC) VISIBLE,
+  INDEX `fk_facturas_usuarios1_idx` (`usuarios_idUsuario` ASC) VISIBLE,
+  INDEX `fk_facturas_tipoFactura1_idx` (`tipoFactura_idTipoFactura` ASC) VISIBLE,
+  CONSTRAINT `fk_facturas_resumen_venta1`
+    FOREIGN KEY (`resumen_venta_idResumen_venta`)
+    REFERENCES `saber_conectar`.`resumen_venta` (`idResumen_venta`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION,
+  CONSTRAINT `fk_facturas_usuarios1`
+    FOREIGN KEY (`usuarios_idUsuario`)
+    REFERENCES `saber_conectar`.`usuarios` (`idUsuario`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION,
+  CONSTRAINT `fk_facturas_tipoFactura1`
+    FOREIGN KEY (`tipoFactura_idTipoFactura`)
+    REFERENCES `saber_conectar`.`tipoFactura` (`idTipoFactura`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION)
+ENGINE = InnoDB;
+
+
+-- -----------------------------------------------------
+-- Table `saber_conectar`.`alumnos_has_cursos`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `saber_conectar`.`alumnos_has_cursos` (
+  `alumnos_idAlumno` INT NOT NULL,
+  `cursos_idCurso` INT NOT NULL,
+  PRIMARY KEY (`alumnos_idAlumno`, `cursos_idCurso`),
+  INDEX `fk_alumnos_has_cursos_cursos1_idx` (`cursos_idCurso` ASC) VISIBLE,
+  INDEX `fk_alumnos_has_cursos_alumnos1_idx` (`alumnos_idAlumno` ASC) VISIBLE,
+  CONSTRAINT `fk_alumnos_has_cursos_alumnos1`
+    FOREIGN KEY (`alumnos_idAlumno`)
+    REFERENCES `saber_conectar`.`alumnos` (`idAlumno`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION,
+  CONSTRAINT `fk_alumnos_has_cursos_cursos1`
+    FOREIGN KEY (`cursos_idCurso`)
+    REFERENCES `saber_conectar`.`cursos` (`idCurso`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION)
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8mb3;
+
+
+-- -----------------------------------------------------
+-- Table `saber_conectar`.`alumnos_has_carreras`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `saber_conectar`.`alumnos_has_carreras` (
+  `alumnos_idAlumno` INT NOT NULL,
+  `carreras_idCarrera` INT NOT NULL,
+  PRIMARY KEY (`alumnos_idAlumno`, `carreras_idCarrera`),
+  INDEX `fk_alumnos_has_carreras_carreras1_idx` (`carreras_idCarrera` ASC) VISIBLE,
+  INDEX `fk_alumnos_has_carreras_alumnos1_idx` (`alumnos_idAlumno` ASC) VISIBLE,
+  CONSTRAINT `fk_alumnos_has_carreras_alumnos1`
+    FOREIGN KEY (`alumnos_idAlumno`)
+    REFERENCES `saber_conectar`.`alumnos` (`idAlumno`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION,
+  CONSTRAINT `fk_alumnos_has_carreras_carreras1`
+    FOREIGN KEY (`carreras_idCarrera`)
+    REFERENCES `saber_conectar`.`carreras` (`idCarrera`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION)
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8mb3;
+
+
+SET SQL_MODE=@OLD_SQL_MODE;
+SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS;
+SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS;
