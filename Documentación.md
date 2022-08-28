@@ -6,6 +6,7 @@
   * [Creando traducciones](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#creamos-las-traducciones)
   * [Llamando las variables ](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#llamamos-las-variables-creadas)
 * [Diagramas](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#diagrama-de-clases-)
+  * [Diagrama de Casos de uso]()
   * [Diagrama de Clases](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#diagrama-de-clases-)
   * [Diagrama de Entidad Relación - DER](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#der-)
   * [Diagrama de Modelo Relacional - MER](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#mer-)
@@ -188,6 +189,10 @@ Suplantamos por
  <a class="nav-link" aria-current="page" routerLink='/login'>{{ "LINKS.INICIO" | translate}}</a>
 </li>
 ```
+
+## Diagrama de Casos de uso 🔀
+
+![Diagrama de Casos de uso](https://i.ibb.co/bJZcgP3/claseUso.png)
 
 ## Diagrama de Clases 🔀
 
