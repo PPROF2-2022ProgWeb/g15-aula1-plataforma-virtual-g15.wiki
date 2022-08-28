@@ -7,7 +7,7 @@
   * [Llamando las variables ](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#llamamos-las-variables-creadas)
 * [Mapa del sitio](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#mapa-de-sitio-)
 * [Diagrama de Entidad Relación - DER](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#der-)
-* [Diagrama de Modelo Relacional - MER](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#der-)
+* [Diagrama de Modelo Relacional - MER](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#mer-)
 * [SQL Script](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#sql-script)
 
 ***
