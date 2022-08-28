@@ -5,10 +5,10 @@
   * [Función cambiarIdioma()](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#creando-funci%C3%B3n-cambiaridioma)
   * [Creando traducciones](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#creamos-las-traducciones)
   * [Llamando las variables ](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#llamamos-las-variables-creadas)
-* [Mapa del sitio](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#mapa-de-sitio-)
-* [Diagrama de Clases](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#diagrama-de-clases-)
-* [Diagrama de Entidad Relación - DER](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#der-)
-* [Diagrama de Modelo Relacional - MER](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#mer-)
+* [Diagramas](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#diagrama-de-clases-)
+  * [Diagrama de Clases](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#diagrama-de-clases-)
+  * [Diagrama de Entidad Relación - DER](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#der-)
+  * [Diagrama de Modelo Relacional - MER](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#mer-)
 * [SQL Script](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#sql-script)
 
 ***
@@ -188,11 +188,6 @@ Suplantamos por
  <a class="nav-link" aria-current="page" routerLink='/login'>{{ "LINKS.INICIO" | translate}}</a>
 </li>
 ```
-
-## Mapa de Sitio 🗺
-El proyecto se encuentra en fase de desarrollo y esta sujeto a constantes cambios.
-
-![Mapa del sitio](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/blob/JenniferFarias/docs/sitemap.png)
 
 ## Diagrama de Clases 🔀
 
