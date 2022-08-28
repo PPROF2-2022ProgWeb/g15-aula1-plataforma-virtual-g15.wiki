@@ -6,7 +6,8 @@
   * [Creando traducciones](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#creamos-las-traducciones)
   * [Llamando las variables ](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#llamamos-las-variables-creadas)
 * [Mapa del sitio](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#mapa-de-sitio-)
-* [Diagrama Entidad Relación - DER](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#der-)
+* [Diagrama de Entidad Relación - DER](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#der-)
+* [Diagrama de Modelo Relacional - MER](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#der-)
 * [SQL Script](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/wiki/Documentaci%C3%B3n#sql-script)
 
 ***
@@ -193,9 +194,12 @@ El proyecto se encuentra en fase de desarrollo y esta sujeto a constantes cambio
 ![Mapa del sitio](https://github.com/PPROF2-2022ProgWeb/g15-aula1-plataforma-virtual-g15/blob/JenniferFarias/docs/sitemap.png)
 
 ## DER 🔀
-El proyecto se encuentra en fase de desarrollo y esta sujeto a constantes cambios.
 
-![Diagrama](https://i.ibb.co/0rnrp9T/der-final.png)
+![Diagrama](https://i.ibb.co/Fbpv1Wt/der.png)
+
+## MER 🔀
+
+![Diagrama de modelo relacional](https://i.ibb.co/0rnrp9T/der-final.png)
 
 ## SQL Script
 
