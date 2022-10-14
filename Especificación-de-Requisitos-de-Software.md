@@ -604,7 +604,8 @@ _Virginia Fernández_
 
 ### 📃 iii.b.f. Sprint 4
 
-**Sprint Backlog:** Incremento al producto (Front + Back integrado)
+**Sprint Backlog:** Incremento al producto (Front + Back integrado).
+
 **INCLUIMOS:**
 * Validaciones con Angular
 * Tablero de control para usuarios y administrador CRUD básico funcional
