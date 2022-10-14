@@ -614,11 +614,12 @@ _Virginia Fernández_
 
 **Responsabilidades:** 
 En este sprint nos reagrupamos y formamos un nuevo equipo de trabajo, buscamos lograr los objetivos propuestos trabajando y colaborando todos los integrantes del grupo.
-Nuevo equipo:
-_Juan Manuel López_
-_Alba Gaitán_
-_Sebastián Ledesma_
-_Brenda Storello_
+
+**Nuevo equipo:**
+*Juan Manuel López
+*Alba Gaitán
+*Sebastián Ledesma
+*Brenda Storello
 
 **Registro de las ceremonias en Scrum:**
 * Planning
