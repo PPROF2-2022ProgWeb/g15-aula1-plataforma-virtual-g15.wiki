@@ -619,7 +619,7 @@ _Alba Gaitán_
 _Sebastián Ledesma_
 _Brenda Storello_
 
-** Registro de las ceremonias en Scrum:**
+**Registro de las ceremonias en Scrum:**
 * Planning
 * Daily
 * Review
