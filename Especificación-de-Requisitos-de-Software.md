@@ -602,3 +602,26 @@ _Virginia Fernández_
 * Review
 * [Retrospective](https://ideaboardz.com/for/Sprint%201/4547921)  
 
+### 📃 iii.b.f. Sprint 4
+
+**Sprint Backlog:** _ Incremento al producto (Front + Back integrado).
+INCLUIMOS:
+* Validaciones con Angular
+* Tablero de control para usuarios y administrador CRUD básico funcional
+* Token ._
+
+
+**Responsabilidades:** 
+En este sprint nos reagrupamos y formamos un nuevo equipo de trabajo, buscamos lograr los objetivos propuestos trabajando y colaborando todos los integrantes del grupo.
+Nuevo equipo:
+_Juan Manuel López_
+_Alba Gaitán_
+_Sebastián Ledesma_
+_Brenda Storello_
+
+** Registro de las ceremonias en Scrum:**
+* Planning
+* Daily
+* Review
+* Retrospective
+
