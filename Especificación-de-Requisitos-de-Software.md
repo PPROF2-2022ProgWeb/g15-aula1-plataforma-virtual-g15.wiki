@@ -604,11 +604,12 @@ _Virginia Fernández_
 
 ### 📃 iii.b.f. Sprint 4
 
-**Sprint Backlog:** _ Incremento al producto (Front + Back integrado).
-INCLUIMOS:
+**Sprint Backlog:** _ Incremento al producto (Front + Back integrado)._
+
+**INCLUIMOS:**
 * Validaciones con Angular
 * Tablero de control para usuarios y administrador CRUD básico funcional
-* Token ._
+* Token 
 
 
 **Responsabilidades:** 
