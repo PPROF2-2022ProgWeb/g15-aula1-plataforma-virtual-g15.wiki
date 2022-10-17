@@ -605,7 +605,9 @@ _Virginia Fernández_
 ### 📃 iii.b.f. Sprint 4
 
 En este sprint nos reagrupamos y formamos un nuevo equipo de trabajo, buscamos lograr los objetivos propuestos trabajando y colaborando todos los integrantes del grupo.
-**Nuevo Equipo**
+
+**Nuevo Equipo:**
+
 🔷Nombre: Gaitán, Alba
 
 🔷Rol: Desarrolladora
