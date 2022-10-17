@@ -630,7 +630,7 @@ En este sprint nos reagrupamos y formamos un nuevo equipo de trabajo, buscamos l
 
 🔷Rol: Desarrollador
 
-🔷Categoría Profesional: Desarrollador front end
+🔷Categoría Profesional: Desarrollador full Stack
 
 🔷Responsabilidad: Maquetador - Desarrollador front end - back end
 
@@ -640,11 +640,11 @@ En este sprint nos reagrupamos y formamos un nuevo equipo de trabajo, buscamos l
 
 🔷Rol: Desarrollador
 
-🔷Categoría Profesional: Desarrollador front end
+🔷Categoría Profesional: Desarrollador Full Stack
 
 🔷Responsabilidad: Maquetador - Desarrolladora front end - back end
 
-🔷Información de contacto : 
+🔷Información de contacto : juanem@hotmail.com
 #
 
 **Sprint Backlog:** 
