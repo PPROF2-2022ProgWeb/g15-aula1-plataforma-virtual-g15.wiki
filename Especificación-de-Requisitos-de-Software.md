@@ -604,7 +604,10 @@ _Virginia Fernández_
 
 ### 📃 iii.b.f. Sprint 4
 
-**Sprint Backlog:** Incremento al producto (Front + Back integrado).
+**Sprint Backlog:
+** Incremento al producto (Front + Back integrado).
+**Actualizar documentación IEEE830, tablero Kanban (project) y Wiki.
+
 
 **INCLUIMOS:**
 * Validaciones con Angular
