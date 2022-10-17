@@ -604,9 +604,52 @@ _Virginia Fernández_
 
 ### 📃 iii.b.f. Sprint 4
 
-**Sprint Backlog:
-** Incremento al producto (Front + Back integrado).
-**Actualizar documentación IEEE830, tablero Kanban (project) y Wiki.
+En este sprint nos reagrupamos y formamos un nuevo equipo de trabajo, buscamos lograr los objetivos propuestos trabajando y colaborando todos los integrantes del grupo.
+**Nuevo Equipo**
+🔷Nombre: Gaitán, Alba
+
+🔷Rol: Desarrolladora
+
+🔷Categoría Profesional: Desarrollador front end
+
+🔷Responsabilidad: Maquetadora - Desarrolladora front end - back end
+
+🔷Información de contacto : albagaitan.fsk@gmail.com
+#
+🔷Nombre: Storello, Brenda
+
+🔷Rol: Desarrolladora
+
+🔷Categoría Profesional: Desarrollador front end
+
+🔷Responsabilidad: Maquetadora - Desarrolladora front end - back end
+
+🔷Información de contacto : Brendastorello@gmail.com
+#
+🔷Nombre: Ledesma, Sebastián
+
+🔷Rol: Desarrollador
+
+🔷Categoría Profesional: Desarrollador front end
+
+🔷Responsabilidad: Maquetador - Desarrollador front end - back end
+
+🔷Información de contacto : sevaledesma@gmail.com
+#
+🔷Nombre: Lopez, Juan Manuel
+
+🔷Rol: Desarrollador
+
+🔷Categoría Profesional: Desarrollador front end
+
+🔷Responsabilidad: Maquetador - Desarrolladora front end - back end
+
+🔷Información de contacto : 
+#
+
+**Sprint Backlog:** 
+*Incremento al producto (Front + Back integrado).
+*Actualizar documentación IEEE830, tablero Kanban (project) y Wiki.
 
 
 **INCLUIMOS:**
@@ -616,9 +659,6 @@ _Virginia Fernández_
 
 
 **Responsabilidades:** 
-En este sprint nos reagrupamos y formamos un nuevo equipo de trabajo, buscamos lograr los objetivos propuestos trabajando y colaborando todos los integrantes del grupo.
-
-**Nuevo equipo:**
 
 _Juan Manuel López_
 
