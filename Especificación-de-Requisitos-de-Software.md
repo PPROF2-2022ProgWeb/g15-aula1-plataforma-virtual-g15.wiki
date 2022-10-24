@@ -651,10 +651,7 @@ En este sprint nos reagrupamos y formamos un nuevo equipo de trabajo, buscamos l
 
 **Registro de las ceremonias en Scrum:**
 
-**Sprint Planning:**
-
-**Sprint Backlog:** 
-
+**Sprint Planning**
 **Los objetivos propuestos fueron:**
 
 * Validaciones con Angular: servicios - inyección de dependencias.
