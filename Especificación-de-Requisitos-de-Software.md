@@ -680,7 +680,7 @@ _Brenda Storello_
 Esta primera reunión que hicimos fue para comparar proyectos y decidir cuál era más conveniente seguir desarrollando. Nos presentamos los nuevos integrantes del grupo y decidimos, en principio, que tarea podía ir tomando cada uno para ir avanzando.
 
 **Daily Scrum:**
-Nos comunicamos constantemente por un grupo de WhatsApp, se asignan tareas que aún no están completas  para poder cumplir con los tiempos establecidos, acordamos que ante algún bloqueante debemos informarlo en el acto para que el resto del equipo pueda ayudar a encontrar una solución.
+Nos comunicamos constantemente por un grupo de WhatsApp, se asignan tareas que aún no están completas  para poder cumplir con los tiempos establecidos, creemos que es importante que cada miembro del equipo conozca qué debe hacer en cada momento, es ideal para facilitar el día a día. Además acordamos que ante algún bloqueante debemos informarlo en el acto para que el resto del equipo pueda ayudar a encontrar una solución.
 
 * Review
 * Retrospective
