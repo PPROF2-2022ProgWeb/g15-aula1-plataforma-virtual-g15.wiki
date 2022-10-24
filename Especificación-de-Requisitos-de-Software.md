@@ -671,8 +671,19 @@ _Sebastián Ledesma_
 _Brenda Storello_
 
 **Registro de las ceremonias en Scrum:**
-* Planning
-* Daily
+
+*Sprint Planning:
+
+Esta primera reunión que hicimos fue para comparar proyectos y decidir cuál era más conveniente seguir desarrollando. Nos presentamos los nuevos integrantes del grupo y decidimos, en principio, que tarea podía ir tomando cada uno para ir avanzando.
+*Los objetivos propuestos fueron:
+-Validaciones con Angular: servicios - inyección de dependencias.
+-Tablero de control para usuarios
+-Tablero de control  administrador CRUD básico funcional de producto y cliente.
+-Actualizar documentación IEEE 830 - tablero Kanban (project) y Wiki.
+
+*Daily Scrum
+Nos comunicamos constantemente por un grupo de WhatsApp, se asignan tareas que aún no están completas  para poder cumplir con los tiempos establecidos, acordamos que ante algún bloqueante debemos informarlo en el acto para que el resto del equipo pueda ayudar a encontrar una solución.
+
 * Review
 * Retrospective
 
