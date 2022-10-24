@@ -651,7 +651,7 @@ En este sprint nos reagrupamos y formamos un nuevo equipo de trabajo, buscamos l
 
 **Registro de las ceremonias en Scrum:**
 
-**Sprint Planning**
+**Sprint Planning:**
 **Los objetivos propuestos fueron:**
 
 * Validaciones con Angular: servicios - inyección de dependencias.
@@ -679,7 +679,7 @@ _Brenda Storello_
 
 Esta primera reunión que hicimos fue para comparar proyectos y decidir cuál era más conveniente seguir desarrollando. Nos presentamos los nuevos integrantes del grupo y decidimos, en principio, que tarea podía ir tomando cada uno para ir avanzando.
 
-**Daily Scrum**
+**Daily Scrum:**
 Nos comunicamos constantemente por un grupo de WhatsApp, se asignan tareas que aún no están completas  para poder cumplir con los tiempos establecidos, acordamos que ante algún bloqueante debemos informarlo en el acto para que el resto del equipo pueda ayudar a encontrar una solución.
 
 * Review
