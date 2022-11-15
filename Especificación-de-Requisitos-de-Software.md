@@ -683,6 +683,7 @@ Esta primera reunión que hicimos fue para comparar proyectos y decidir cuál er
 Nos comunicamos constantemente por un grupo de WhatsApp, se asignan tareas que aún no están completas  para poder cumplir con los tiempos establecidos, creemos que es importante que cada miembro del equipo conozca qué debe hacer en cada momento, es ideal para facilitar el día a día. Además acordamos que ante algún bloqueante debemos informarlo en el acto para que el resto del equipo pueda ayudar a encontrar una solución.
 
 **Review:**
+Revisamos lo que se realizó durante el Sprint, y analizamos los cambios que tuvo el Product Backlog. Al planificar las actividades, creemos que pudimos tener un mejor control para la realización de las dichas actividades en el tiempo estipulado. Incorporamos y buscamos poner en práctica nuevas herramientas y conocimientos. Logramos los objetivos y pudimos ir avanzando corrigiendo errores y superando obstáculos que llegamos a tener, en las daylis los mencionábamos para encontrarles la solución y lograr el mejor desempeño del equipo. 
 
 **Retrospective:**
 Link: https://ideaboardz.com/for/SPRINT4%20-%20RETROSPECTIVE/4724547
