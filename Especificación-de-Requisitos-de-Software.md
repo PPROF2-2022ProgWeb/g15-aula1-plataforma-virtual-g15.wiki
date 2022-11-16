@@ -437,6 +437,7 @@ Actividades: _Observa e indaga información sobre la plataforma, precios de lice
 **Estado:** _Finalizada_
 
 **Iteración(Sprint):** _004_
+#
 
 **Prioridad:** _Alta_
 
