@@ -312,7 +312,7 @@ Actividades: _Observa e indaga información sobre la plataforma, precios de lice
 
 **Alias:** _Validar usuario_
 
-**Estado:** _En curso_
+**Estado:** _Finalizada_
 
 **Iteración(Sprint):** _003_
 #
@@ -322,7 +322,7 @@ Actividades: _Observa e indaga información sobre la plataforma, precios de lice
 
 **Alias:** _Crear cursos y carreras_
 
-**Estado:** _En curso_
+**Estado:** _Finalizada_
 
 **Iteración(Sprint):** _004_
 #
@@ -332,9 +332,9 @@ Actividades: _Observa e indaga información sobre la plataforma, precios de lice
 
 **Alias:** _Listar cursos y carreras_
 
-**Estado:** _En curso_
+**Estado:** _Finalizada_
 
-**Iteración(Sprint):** _005_
+**Iteración(Sprint):** _004_
 #
 **Prioridad:** _Media_
 
@@ -362,7 +362,7 @@ Actividades: _Observa e indaga información sobre la plataforma, precios de lice
 
 **Alias:** _Módulos y componentes_
 
-**Estado:** _En curso_
+**Estado:** _Finalizada_
 
 **Iteración(Sprint):** _001_
 #
@@ -395,7 +395,7 @@ Actividades: _Observa e indaga información sobre la plataforma, precios de lice
 
 **Alias:** _Creación de cursos o carreras_
 
-**Estado:** _En curso_
+**Estado:** _Finalizada_
 
 **Iteración(Sprint):** _001_
 #
@@ -405,7 +405,7 @@ Actividades: _Observa e indaga información sobre la plataforma, precios de lice
 
 **Alias:** _DB MySQL_
 
-**Estado:** _En curso_
+**Estado:** _Finalizada_
 
 **Iteración(Sprint):** _003_
 #
@@ -415,7 +415,7 @@ Actividades: _Observa e indaga información sobre la plataforma, precios de lice
 
 **Alias:** _DER y Modelo Relacional_
 
-**Estado:** _En curso_
+**Estado:** _Finalizada_
 
 **Iteración(Sprint):** _003_
 #
@@ -425,9 +425,29 @@ Actividades: _Observa e indaga información sobre la plataforma, precios de lice
 
 **Alias:** _Diagrama de Clases y Casos de Uso_
 
-**Estado:** _En curso_
+**Estado:** _Finalizada_
 
 **Iteración(Sprint):** _003_
+#
+**Prioridad:** _Alta_
+
+**Propósito:** _Tablero de control para usuarios: Mostrar catálogo_
+**Alias:** _ Tablero de control para usuarios_
+
+**Estado:** _Finalizada_
+
+**Iteración(Sprint):** _004_
+
+**Prioridad:** _Alta_
+
+**Propósito:** _Tablero de control  administrador CRUD básico funcional de producto y cliente_
+
+**Alias:** _ Tablero de control administrador_
+
+**Estado:** _Finalizada_
+
+**Iteración(Sprint):** _004_
+
 #
 ### 📃 iii.b. Sprints
 #
